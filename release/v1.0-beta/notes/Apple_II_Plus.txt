@@ -1,0 +1,25 @@
+WARGAMES v1.0 BETA: APPLE II PLUS
+
+Boot the GAME disk in drive 1 (slot 6). Needs DOS 3.3 and Applesoft in
+ROM, the standard II Plus. Tested in emulation as a 64K II Plus (16K
+language card).
+
+What is different on a II Plus
+  - No lowercase. In chess, Joshua's pieces show as inverse capitals;
+    Bridge asks you to PICK NORTH'S CARD; board borders use ! instead
+    of the vertical bar.
+  - No screen-refresh signal, so while Joshua thinks the clock estimates
+    time from BASIC statement counts. It can run a little slow during long
+    chess or gin turns. That is in your favor.
+  - Esc opens setup at the title and pauses at any prompt. Ctrl-Reset
+    restarts from the title.
+
+Sound and speech
+  - The built-in speaker plays everything with no card.
+  - A Phasor or Mockingboard speech chip in slot 4 is found automatically.
+  - A Votrax Type 'N Talk on a serial card in slot 1 or 2 can be chosen
+    in setup (Esc at the title).
+
+Files in this folder
+  WARGAMES_v1.0_Beta_Game.dsk / .woz     boot this one
+  WARGAMES_v1.0_Beta_Source.dsk / .woz   the commented source, for reading

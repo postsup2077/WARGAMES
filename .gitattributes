@@ -1,0 +1,17 @@
+# Disk images, machine code, pictures and media are binary
+*.dsk binary
+*.do  binary
+*.po  binary
+*.nib binary
+*.woz binary
+*.BIN binary
+*.PIC binary
+*.wav binary
+*.pdf binary
+*.png binary
+
+# Source stays as written
+*.BAS text eol=lf
+*.ASM text eol=lf
+*.py  text eol=lf
+*.c   text eol=lf

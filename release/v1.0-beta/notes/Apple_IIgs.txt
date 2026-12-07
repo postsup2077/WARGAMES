@@ -1,0 +1,23 @@
+WARGAMES v1.0 BETA: APPLE IIgs
+
+Boot the GAME disk from a 5.25-inch drive (or a Disk II-style drive
+emulator) on slot 6: set Control Panel > Slots > Startup Slot to 6, or
+type PR#6 at the BASIC prompt.
+
+Speed
+  - At Fast speed the IIgs runs about 2.5 times faster than a IIe:
+    Joshua thinks faster and screens draw faster.
+  - For the 1983 pace, set Control Panel > System Speed to Normal.
+  - The clock keeps real time at either speed.
+  - Phone and speaker sounds drop the CPU to 1 MHz while they play, so
+    their pitch stays right.
+
+Notes
+  - Esc opens setup at the title and pauses at any prompt. Ctrl-Reset
+    restarts from the title.
+  - A Phasor or Mockingboard speech chip in slot 4 is found automatically;
+    otherwise the built-in speaker plays every sound.
+
+Files in this folder
+  WARGAMES_v1.0_Beta_Game.dsk / .woz     boot this one
+  WARGAMES_v1.0_Beta_Source.dsk / .woz   the commented source, for reading

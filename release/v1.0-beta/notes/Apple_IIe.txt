@@ -1,0 +1,23 @@
+WARGAMES v1.0 BETA: APPLE IIe
+
+Boot the GAME disk in drive 1 (slot 6). The IIe is the reference
+machine: everything runs at 1983 speed. Enhanced or unenhanced, 64K or
+128K. No 80-column card is needed; the game turns 80-column firmware off
+and runs in 40 columns.
+
+Notes
+  - The clock keeps time off the screen refresh, within about 15 percent.
+  - Esc opens setup at the title and pauses at any prompt. Ctrl-Reset
+    restarts from the title.
+  - Choose display 2 in setup for a green monochrome monitor: map
+    outlines draw as thin solid lines and the labels stand out.
+
+Sound and speech
+  - The built-in speaker plays everything with no card.
+  - A Phasor or Mockingboard speech chip in slot 4 is found automatically.
+  - A Votrax Type 'N Talk on a serial card in slot 1 or 2 can be chosen
+    in setup.
+
+Files in this folder
+  WARGAMES_v1.0_Beta_Game.dsk / .woz     boot this one
+  WARGAMES_v1.0_Beta_Source.dsk / .woz   the commented source, for reading

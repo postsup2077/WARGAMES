@@ -1,0 +1,20 @@
+WARGAMES v1.0 BETA: APPLE IIc
+
+Boot the GAME disk in the built-in drive. The game needs a 5.25-inch
+DOS 3.3 disk: a real floppy (write the .dsk with ADTPro, or the .woz with
+Applesauce) or a Disk II-style drive emulator such as a Floppy Emu in
+Disk II mode. Flash or SmartPort hard-drive devices that only serve
+ProDOS volumes will not boot it.
+
+Notes
+  - Plays the same as the IIe.
+  - The IIc has no slots, so speech cards are not used; the built-in
+    speaker plays every sound.
+  - With no screen-refresh signal the clock estimates time while Joshua
+    thinks, so it can run a little slow during long chess or gin turns.
+  - Esc opens setup at the title and pauses at any prompt. Ctrl-Reset
+    restarts from the title.
+
+Files in this folder
+  WARGAMES_v1.0_Beta_Game.dsk / .woz     boot this one
+  WARGAMES_v1.0_Beta_Source.dsk / .woz   the commented source, for reading
